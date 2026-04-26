@@ -1,0 +1,6 @@
+{
+  "name": "Library",
+  "description": "A comprehensive library management system with real-time book tracking, member records, and borrowing management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
